@@ -1,0 +1,48 @@
+---
+// Footer.astro
+---
+<footer class="bg-blue-900 text-white pt-16 pb-8 px-6 mt-auto">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 border-b border-blue-800 pb-12 mb-8">
+    <!-- Newsletter -->
+    <div class="lg:col-span-2 space-y-4">
+      <h3 class="text-xl font-bold tracking-tight">Inscrivez-vous à notre Newsletter</h3>
+      <p class="text-blue-200 text-sm max-w-md">Recevez nos conseils santé, nos offres exclusives et restez informés de l'actualité de votre pharmacie.</p>
+      <form class="flex mt-4 gap-2 max-w-md" onsubmit="event.preventDefault();">
+        <input type="email" placeholder="Votre email..." class="flex-grow px-4 py-3 rounded-md bg-white text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-green-500" required />
+        <button type="submit" class="px-6 py-3 bg-green-500 text-white font-semibold rounded-md hover:bg-green-600 transition-colors">
+          S'inscrire
+        </button>
+      </form>
+    </div>
+
+    <!-- Navigation -->
+    <div>
+      <h4 class="font-bold mb-4">Pharmacie Centrale</h4>
+      <ul class="space-y-2 text-sm text-blue-200">
+        <li><a href="#services" class="hover:text-white transition-colors">Nos Services</a></li>
+        <li><a href="#produits" class="hover:text-white transition-colors">Nos Produits</a></li>
+        <li><a href="#engagements" class="hover:text-white transition-colors">Nos Engagements</a></li>
+        <li><a href="#contact" class="hover:text-white transition-colors">Prendre RDV</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h4 class="font-bold mb-4">Nous Trouver</h4>
+      <ul class="space-y-2 text-sm text-blue-200">
+        <li>123 Rue de la République</li>
+        <li>69002 Lyon</li>
+        <li class="pt-2">Tél : 04 78 00 00 00</li>
+        <li>Lundi - Samedi : 8h30 - 19h30</li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-blue-300">
+    <div>&copy; {new Date().getFullYear()} Pharmacie Centrale Lyon. Tous droits réservés.</div>
+    <div class="flex gap-4">
+      <a href="#" class="hover:text-white transition-colors">Mentions légales</a>
+      <a href="#" class="hover:text-white transition-colors">Politique de confidentialité</a>
+    </div>
+  </div>
+</footer>
